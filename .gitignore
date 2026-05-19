@@ -1,0 +1,27 @@
+# Entorno Virtual
+venv/
+.venv/
+env/
+
+# Django
+db.sqlite3
+*.log
+staticfiles/
+media/
+
+# Python y caché
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Variables de entorno (¡Seguridad!)
+.env
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+
+# IDEs (Opcional, por si usan VS Code o JetBrains)
+.idea/
+.vscode/
